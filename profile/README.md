@@ -2,7 +2,7 @@
 
 Developer tools you buy once. Each tool is a private GitHub repository you are invited to after you buy: the source, and every version published to it. Based in San Diego, California.
 
-37 tools, $49 to $149 each, paid once (plus sales tax where it applies). Store: https://dominares.org/tools · Support: support@dominares.org
+38 tools, $1 to $149 each, paid once (plus sales tax where it applies). Store: https://dominares.org/tools · Support: support@dominares.org
 
 | Tool | What it does | Shelf | Price | Buy |
 | --- | --- | --- | --- | --- |
@@ -43,5 +43,6 @@ Developer tools you buy once. Each tool is a private GitHub repository you are i
 | [asgiwarden](https://github.com/Dominares-Tools/asgiwarden-docs) | One hardening kit for FastAPI and Starlette. | Security & hardening | $99 | [Buy](https://dominares.org/tools/asgiwarden) |
 | [uploadwarden](https://github.com/Dominares-Tools/uploadwarden-docs) | Accept file uploads without the usual holes. | Security & hardening | $49 | [Buy](https://dominares.org/tools/uploadwarden) |
 | [whoanddo](https://github.com/Dominares-Tools/whoanddo-docs) | Admin accounts, roles and an honest audit log. | Security & hardening | $149 | [Buy](https://dominares.org/tools/whoanddo) |
+| [fieldskills](https://github.com/Dominares-Tools/fieldskills-docs) | Eight Claude Code skills from real shipping. | Agent skills | $1 | [Buy](https://dominares.org/tools/fieldskills) |
 
 Each tool's page here is a public mirror of its README and changelog. The software itself stays in the private repository buyers are invited to. License: https://dominares.org/license
